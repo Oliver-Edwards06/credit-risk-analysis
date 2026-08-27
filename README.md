@@ -19,7 +19,7 @@ Last part was the model, I ran a logistic regression to check if having a guaran
 
 ## Findings
 - Co-applicant loans default at 43.9%, guarantor loans default at 19.2%, even though logically both should reduce risk since someone else is backing the loan
-- Co-applicant loans are just bigger on average (£4,350 vs £2,485), and skew more toward furniture purchases, but the risk gap doesn't fully close even once amount is accounted for
+- Co-applicant loans are just bigger on average (£4,350 vs £2,485) and skew more toward furniture purchases, but the risk gap doesn't fully close even once amount is accounted for
 - Guarantor loans are concentrated among lower job tiers, only 1.9% are top job tier vs 15.3% for loans with no one else on them, suggesting it's more of a requirement than a general safety net
 - Guarantor effect held up in the regression (p = 0.010) after controlling for amount, job, credit history and duration
 - Used cars at a high loan amount band had an oddly low default rate (3.1%), tried age and duration as explanations and neither one worked, so that one's just left flagged
@@ -29,7 +29,7 @@ Last part was the model, I ran a logistic regression to check if having a guaran
 - Review co-applicant approval criteria, especially at higher loan amounts, works out to around £55k more in bad debt than if it performed at the guarantor rate
 
 ## Tools
-Python (pandas, statsmodels, matplotlib), SQL/SQLite for some of the earlier exploration
+Python (pandas, statsmodels, matplotlib)
 
 ## Running it
 1. clone the repo
